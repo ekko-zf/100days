@@ -200,7 +200,7 @@ export function RainyRelax() {
 
   const musicAudioRef = useRef<HTMLAudioElement | null>(null);
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
-  const animationFrameRef = useRef<number>();
+  const animationFrameRef = useRef<number | undefined>(undefined);
   const raindropsRef = useRef<Raindrop[]>([]);
   const audioContextRef = useRef<AudioContext | null>(null);
   const rainSoundSourceRef = useRef<{ 

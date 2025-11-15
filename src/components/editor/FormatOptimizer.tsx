@@ -36,7 +36,7 @@ export function FormatOptimizer({ editor, onOptimize }: FormatOptimizerProps) {
       const formatted = formatTextToMarkdown(text);
       const html = marked.parse(formatted) as string;
       if (editor && html) {
-        editor.commands.setContent(html, false);
+        editor.commands.setContent(html, { emitUpdate: false });
         setTimeout(() => {
           editor.commands.focus();
         }, 100);
@@ -96,7 +96,7 @@ export function FormatOptimizer({ editor, onOptimize }: FormatOptimizerProps) {
           const formatted = formatTextToMarkdown(text);
           const html = marked.parse(formatted) as string;
           if (editor && html) {
-            editor.commands.setContent(html, false);
+            editor.commands.setContent(html, { emitUpdate: false });
             setTimeout(() => {
               editor.commands.focus();
             }, 100);
@@ -125,7 +125,7 @@ export function FormatOptimizer({ editor, onOptimize }: FormatOptimizerProps) {
         // 应用到编辑器
         if (editor && html) {
           console.log('正在设置编辑器内容...');
-          editor.commands.setContent(html, false);
+          editor.commands.setContent(html, { emitUpdate: false });
           console.log('编辑器内容已更新');
           
           // 确保编辑器获得焦点
@@ -166,7 +166,7 @@ export function FormatOptimizer({ editor, onOptimize }: FormatOptimizerProps) {
         const formatted = formatTextToMarkdown(text);
         const html = marked.parse(formatted) as string;
         if (editor && html) {
-          editor.commands.setContent(html, false);
+          editor.commands.setContent(html, { emitUpdate: false });
           setTimeout(() => {
             editor.commands.focus();
           }, 100);
@@ -193,7 +193,7 @@ export function FormatOptimizer({ editor, onOptimize }: FormatOptimizerProps) {
         const formatted = formatTextToMarkdown(text);
         const html = marked.parse(formatted) as string;
         if (editor && html) {
-          editor.commands.setContent(html, false);
+          editor.commands.setContent(html, { emitUpdate: false });
           setTimeout(() => {
             editor.commands.focus();
           }, 100);
